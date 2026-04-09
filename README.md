@@ -36,7 +36,6 @@ An interactive Computer Vision application that classifies handwritten digits (0
 ├── train.py                    # Model training script
 ├── config.yaml                 # Centralized hyperparameters
 ├── requirements.txt            # Python dependencies
-└── Project_Report.md           # Full project report
 ```
 
 ---
@@ -115,7 +114,3 @@ Open your browser at `http://localhost:8501` to interact with the application.
 
 ---
 
-## 📝 Report & Video
-
-- **Full Report:** See [Project_Report.md](Project_Report.md)
-- **Video Demo:** [Insert YouTube/Drive Link Here]
