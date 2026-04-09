@@ -1,0 +1,19 @@
+# Core Deep Learning
+torch>=2.6.0
+torchvision>=0.21.0
+torchaudio>=2.6.0
+
+# Data & ML
+numpy>=2.4.0
+scikit-learn>=1.8.0
+opencv-python>=4.13.0
+Pillow>=12.0.0
+PyYAML>=6.0.0
+matplotlib>=3.10.0
+
+# Web Application
+streamlit>=1.56.0
+streamlit-drawable-canvas>=0.9.3
+
+# Utilities
+tqdm>=4.67.0

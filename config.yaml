@@ -1,0 +1,26 @@
+project:
+  name: "Computer Vision Final Project"
+  track: "Track 2"
+
+dataset:
+  zip_path: "data/dataset.zip"
+  extract_path: "data/extracted"
+  # Set to "L" for grayscale (MNIST) or "RGB" for color images
+  image_mode: "L"  
+  image_size: 28 # Resizing dimension (28x28 for MNIST)
+  num_classes: 10
+
+training:
+  batch_size: 128
+  epochs: 15
+  learning_rate: 0.001
+  # Use GPU if available
+  device: "cuda"
+
+model:
+  name: "AttentionCNN" # Or "BaselineCNN"
+  channels: 1 # Same as image_mode: 1 for grayscale, 3 for RGB
+  features_dim: 128 # Dimensionality of the embedding layer
+
+# python train.py
+# streamlit run app.py

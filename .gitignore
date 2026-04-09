@@ -1,0 +1,30 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Extracted dataset (regenerated from dataset.zip at runtime)
+data/extracted/
+data/MNIST/
+
+# Old model weights (before refactoring)
+mnist_cnn.pth
+
+# Generated at runtime (reproducible)
+data/val_embeddings.npz
+training_metrics.png
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Empty placeholder folders
+app_pages/
